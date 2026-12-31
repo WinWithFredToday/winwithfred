@@ -132,7 +132,7 @@ a:hover { text-decoration:underline; }
 </div>
 
 <footer class="footer">
-  <p>&copy; 2026 WinWithFred.com &bull; <a href="privacy">Privacy</a> &bull; <a href="terms">Terms</a></p>
+  <p>&copy; <span data-year>2026</span> WinWithFred.com &bull; <a href="privacy">Privacy</a> &bull; <a href="terms">Terms</a></p>
 </footer>
 
 <script>
@@ -243,5 +243,6 @@ function restartQuiz() {
 renderQuestion();
 </script>
 <script src="mobile-nav.js"></script>
+<script>document.querySelectorAll("[data-year]").forEach(function(e){e.textContent=new Date().getFullYear()})</script>
 </body>
 </html>

@@ -225,11 +225,12 @@ a:hover{text-decoration:underline}
     <div class="footer-col"><h4>Blog</h4><ul><li><a href="/blog">Habits</a></li><li><a href="/blog">Goals</a></li><li><a href="/blog">Mindset</a></li><li><a href="/blog">Productivity</a></li></ul></div>
     <div class="footer-col"><h4>Site</h4><ul><li><a href="/about">About Fred</a></li><li><a href="mailto:hello@winwithfred.com">Contact</a></li><li><a href="/privacy">Privacy Policy</a></li><li><a href="/mental-health-resources">Mental Health Resources</a></li></ul></div>
   </div>
-  <div class="footer-bottom"><span>&copy; 2026 WinWithFred.com &mdash; All rights reserved.</span><span>Built for people who get things done.</span></div>
+  <div class="footer-bottom"><span>&copy; <span data-year>2026</span> WinWithFred.com &mdash; All rights reserved.</span><span>Built for people who get things done.</span></div>
 </footer>
 
 <script>document.addEventListener('DOMContentLoaded',()=>initAuthNavbar());</script>
 <!-- v2 -->
 <script src="/mobile-nav.js"></script>
+<script>document.querySelectorAll("[data-year]").forEach(function(e){e.textContent=new Date().getFullYear()})</script>
 </body>
 </html>

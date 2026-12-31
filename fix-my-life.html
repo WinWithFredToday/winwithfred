@@ -609,7 +609,7 @@ p  { color: #374151; }
     </div>
   </div>
   <div class="footer-bottom">
-    <span>&copy; 2026 WinWithFred. Made with intent.</span>
+    <span>&copy; <span data-year>2026</span> WinWithFred. Made with intent.</span>
     <span>No trackers. No BS.</span>
   </div>
 </footer>
@@ -831,5 +831,6 @@ document.addEventListener('DOMContentLoaded', () => initAuthNavbar());
 </script>
 
 <script src="mobile-nav.js"></script>
+<script>document.querySelectorAll("[data-year]").forEach(function(e){e.textContent=new Date().getFullYear()})</script>
 </body>
 </html>
