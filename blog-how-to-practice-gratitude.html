@@ -575,7 +575,7 @@ h1, h2, h3, h4 { font-family: var(--heading-font); }
     </div>
   </div>
   <div class="footer-bottom">
-    <span>&copy; 2026 WinWithFred. All rights reserved.</span>
+    <span>&copy; <span data-year>2026</span> WinWithFred. All rights reserved.</span>
     <span>Built for people who refuse to stay stuck.</span>
   </div>
 </footer>
@@ -1034,5 +1034,6 @@ h1, h2, h3, h4 { font-family: var(--heading-font); }
 </script>
 
 <script src="/mobile-nav.js"></script>
+<script>document.querySelectorAll("[data-year]").forEach(function(e){e.textContent=new Date().getFullYear()})</script>
 </body>
 </html>

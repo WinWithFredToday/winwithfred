@@ -320,7 +320,7 @@
 </div>
 
 <footer>
-  <p>&copy; 2025 WinWithFred. All rights reserved. | <a href="privacy">Privacy</a> | <a href="terms">Terms</a></p>
+  <p>&copy; <span data-year>2026</span> WinWithFred. All rights reserved. | <a href="privacy">Privacy</a> | <a href="terms">Terms</a></p>
 </footer>
 
 <script src="wwf-auth.js"></script>
@@ -462,5 +462,6 @@
 }
 </script>
 <script src="/mobile-nav.js"></script>
+<script>document.querySelectorAll("[data-year]").forEach(function(e){e.textContent=new Date().getFullYear()})</script>
 </body>
 </html>

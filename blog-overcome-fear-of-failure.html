@@ -338,7 +338,7 @@
   </div>
 
   <footer>
-    <p>Â© 2026 WinWithFred</p>
+    <p>Â© <span data-year>2026</span> WinWithFred</p>
     <p style="margin-top:12px;">
       <a href="/blog">Blog</a>
       <a href="/tools">Tools</a>
@@ -801,5 +801,6 @@
 })();
 </script>
 
+<script>document.querySelectorAll("[data-year]").forEach(function(e){e.textContent=new Date().getFullYear()})</script>
 </body>
 </html>

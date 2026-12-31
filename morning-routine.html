@@ -888,7 +888,7 @@ p  { color: #374151; }
     </div>
   </div>
   <div class="footer-bottom">
-    <div>&copy; 2026 WinWithFred. All rights reserved.</div>
+    <div>&copy; <span data-year>2026</span> WinWithFred. All rights reserved.</div>
     <div>Built by people who actually use these tools.</div>
   </div>
 </footer>
@@ -1238,5 +1238,6 @@ document.addEventListener('DOMContentLoaded', () => initAuthNavbar());
 </script>
 
 <script src="mobile-nav.js"></script>
+<script>document.querySelectorAll("[data-year]").forEach(function(e){e.textContent=new Date().getFullYear()})</script>
 </body>
 </html>
