@@ -271,7 +271,7 @@ footer{background:var(--dark2);border-top:1px solid var(--border);padding:2rem 1
 <div class="highlight-box"><p>This week: Pick one voluntary hard thing. A cold shower, a difficult conversation, a workout that tests you. Do it. Notice that you survived it. That is how toughness starts.</p></div>
 </div>
 <footer>
-<p>&copy; 2026 WinWithFred &nbsp;&bull;&nbsp; <a href="/blog">Blog</a> &nbsp;&bull;&nbsp; <a href="/tools">Tools</a> &nbsp;&bull;&nbsp; <a href="/">Home</a></p>
+<p>&copy; <span data-year>2026</span> WinWithFred &nbsp;&bull;&nbsp; <a href="/blog">Blog</a> &nbsp;&bull;&nbsp; <a href="/tools">Tools</a> &nbsp;&bull;&nbsp; <a href="/">Home</a></p>
 </footer>
 <script src="/mobile-nav.js"></script>
 <!-- WF Sticky Bar -->
@@ -1003,7 +1003,7 @@ footer{background:var(--dark2);border-top:1px solid var(--border);padding:2rem 1
 <div class="highlight-box"><p>This week: Pick one voluntary hard thing. A cold shower, a difficult conversation, a workout that tests you. Do it. Notice that you survived it. That is how toughness starts.</p></div>
 </div>
 <footer>
-<p>&copy; 2026 WinWithFred &nbsp;&bull;&nbsp; <a href="/blog">Blog</a> &nbsp;&bull;&nbsp; <a href="/tools">Tools</a> &nbsp;&bull;&nbsp; <a href="/">Home</a></p>
+<p>&copy; <span data-year>2026</span> WinWithFred &nbsp;&bull;&nbsp; <a href="/blog">Blog</a> &nbsp;&bull;&nbsp; <a href="/tools">Tools</a> &nbsp;&bull;&nbsp; <a href="/">Home</a></p>
 </footer>
 <script src="/mobile-nav.js"></script>
 <!-- WF Sticky Bar -->
@@ -1350,7 +1350,7 @@ footer{background:var(--dark2);border-top:1px solid var(--border);padding:2rem 1
 <div class="highlight-box"><p>This week: Pick one voluntary hard thing. A cold shower, a difficult conversation, a workout that tests you. Do it. Notice that you survived it. That is how toughness starts.</p></div>
 </div>
 <footer>
-<p>&copy; 2026 WinWithFred &nbsp;&bull;&nbsp; <a href="/blog">Blog</a> &nbsp;&bull;&nbsp; <a href="/tools">Tools</a> &nbsp;&bull;&nbsp; <a href="/">Home</a></p>
+<p>&copy; <span data-year>2026</span> WinWithFred &nbsp;&bull;&nbsp; <a href="/blog">Blog</a> &nbsp;&bull;&nbsp; <a href="/tools">Tools</a> &nbsp;&bull;&nbsp; <a href="/">Home</a></p>
 </footer>
 <script src="/mobile-nav.js"></script>
 <!-- WF Sticky Bar -->
@@ -1688,7 +1688,7 @@ footer{background:var(--dark2);border-top:1px solid var(--border);padding:2rem 1
 <div class="highlight-box"><p>This week: Pick one voluntary hard thing. A cold shower, a difficult conversation, a workout that tests you. Do it. Notice that you survived it. That is how toughness starts.</p></div>
 </div>
 <footer>
-<p>&copy; 2026 WinWithFred &nbsp;&bull;&nbsp; <a href="/blog">Blog</a> &nbsp;&bull;&nbsp; <a href="/tools">Tools</a> &nbsp;&bull;&nbsp; <a href="/">Home</a></p>
+<p>&copy; <span data-year>2026</span> WinWithFred &nbsp;&bull;&nbsp; <a href="/blog">Blog</a> &nbsp;&bull;&nbsp; <a href="/tools">Tools</a> &nbsp;&bull;&nbsp; <a href="/">Home</a></p>
 </footer>
 <script src="/mobile-nav.js"></script>
 <!-- WF Sticky Bar -->
@@ -1751,5 +1751,6 @@ footer{background:var(--dark2);border-top:1px solid var(--border);padding:2rem 1
   popup.addEventListener('click', function(e){ if(e.target===popup){ popup.style.display='none'; sessionStorage.setItem('wf-popup-closed','1'); } });
 })();
 </script>
+<script>document.querySelectorAll("[data-year]").forEach(function(e){e.textContent=new Date().getFullYear()})</script>
 </body>
 </html>

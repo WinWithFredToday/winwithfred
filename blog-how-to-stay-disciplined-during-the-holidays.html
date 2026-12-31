@@ -544,7 +544,7 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <span>&copy; 2026 WinWithFred.com</span>
+    <span>&copy; <span data-year>2026</span> WinWithFred.com</span>
     <span>No fluff. No gimmicks. Just results.</span>
   </div>
 </footer>
@@ -1004,5 +1004,6 @@
 })();
 </script>
 
+<script>document.querySelectorAll("[data-year]").forEach(function(e){e.textContent=new Date().getFullYear()})</script>
 </body>
 </html>

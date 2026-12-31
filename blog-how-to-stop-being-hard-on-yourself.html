@@ -403,7 +403,7 @@ Self-compassionate: "I am on a different path with different circumstances. Wher
 </div>
 </div>
 <div class="footer-bottom">
-<span>&copy; 2026 WinWithFred.com</span>
+<span>&copy; <span data-year>2026</span> WinWithFred.com</span>
 <span>No fluff. No gimmicks. Just results.</span>
 </div>
 </footer>
@@ -1282,7 +1282,7 @@ Self-compassionate: "I am on a different path with different circumstances. Wher
 </div>
 </div>
 <div class="footer-bottom">
-<span>&copy; 2026 WinWithFred.com</span>
+<span>&copy; <span data-year>2026</span> WinWithFred.com</span>
 <span>No fluff. No gimmicks. Just results.</span>
 </div>
 </footer>
@@ -1352,5 +1352,6 @@ sessionStorage.setItem('wf-popup-closed','1');
 popup.addEventListener('click', function(e){ if(e.target===popup){ popup.style.display='none'; sessionStorage.setItem('wf-popup-closed','1'); } });
 })();
 </script>
+<script>document.querySelectorAll("[data-year]").forEach(function(e){e.textContent=new Date().getFullYear()})</script>
 </body>
 </html>

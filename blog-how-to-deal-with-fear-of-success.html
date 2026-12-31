@@ -571,7 +571,7 @@ font-weight: 700;
 </div>
 </div>
 <div class="footer-bottom">
-<span>&copy; 2026 WinWithFred. All rights reserved.</span>
+<span>&copy; <span data-year>2026</span> WinWithFred. All rights reserved.</span>
 <span>Built to help you win.</span>
 </div>
 </footer>
@@ -1042,5 +1042,6 @@ popup.addEventListener('click', function(e){ if(e.target===popup){ popup.style.d
 </script>
 
 <script src="/mobile-nav.js"></script>
+<script>document.querySelectorAll("[data-year]").forEach(function(e){e.textContent=new Date().getFullYear()})</script>
 </body>
 </html>

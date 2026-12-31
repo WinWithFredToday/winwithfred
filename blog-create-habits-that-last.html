@@ -242,7 +242,7 @@
 <p>The habit builder at WinWithFred is designed around these exact principles. Try it today and build your first real streak.</p>
 <div class="highlight-box"><p>Start today: Pick one habit. Make it tiny. Attach it to something you already do. Track it for seven days. That is your entire job this week.</p></div>
 </div>
-<footer><p>&copy; 2026 WinWithFred &nbsp;&bull;&nbsp; <a href="/blog">Blog</a> &nbsp;&bull;&nbsp; <a href="/tools">Tools</a> &nbsp;&bull;&nbsp; <a href="/">Home</a></p></footer>
+<footer><p>&copy; <span data-year>2026</span> WinWithFred &nbsp;&bull;&nbsp; <a href="/blog">Blog</a> &nbsp;&bull;&nbsp; <a href="/tools">Tools</a> &nbsp;&bull;&nbsp; <a href="/">Home</a></p></footer>
 <script src="/mobile-nav.js"></script>
 <!-- WF Sticky Bar -->
 <div id="wf-sticky-bar" style="position:fixed;bottom:0;left:0;right:0;z-index:9998;background:linear-gradient(135deg,#1a1a2e 0%,#16213e 100%);padding:14px 20px;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;box-shadow:0 -4px 24px rgba(0,0,0,0.35);transform:translateY(100%);transition:transform 0.45s ease;">
@@ -698,5 +698,6 @@
 })();
 </script>
 
+<script>document.querySelectorAll("[data-year]").forEach(function(e){e.textContent=new Date().getFullYear()})</script>
 </body>
 </html>
